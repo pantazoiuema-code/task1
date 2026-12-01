@@ -1,0 +1,18 @@
+.input-wrapper{
+    height: 50px;
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid white;
+}
+input{
+    height: 50%;
+    width: 80%;
+    background: none;
+    border: none;
+}
+
+img{
+    height: 80%;
+}
