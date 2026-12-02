@@ -1,0 +1,68 @@
+.fundal-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.oac1-wrapper,
+.selfistick1-wrapper,
+.personaje1-wrapper,
+.oac2-wrapper,
+.selfistick2-wrapper,
+.personaje2-wrapper {
+  position: absolute;
+}
+
+.fundal-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.oac1-wrapper{
+    width: 502px;
+    height: 502px;
+    top: 163px;
+    left: 174px;
+}
+
+.selfistick1-wrapper{
+    width: 704px;
+    height: 935px;
+    top: 163px;
+    left: 1221px;
+}
+
+.personaje1-wrapper{
+    width: 1538px;
+    height: 769px;
+    top: 683px;
+    left: -247px;
+}
+
+.oac2-wrapper{
+    width: 502px;
+    height: 502px;
+    top: 1318px;
+    left: 896px;
+}
+
+.selfistick2-wrapper{
+    width: 121px;
+    height: 65px;
+    top: 1761.42px;
+    left: 377.75px;
+}
+
+.personaje2-wrapper{
+    width: 1538px;
+    height: 769px;
+    top: 1423px;
+    left: 1007px;
+    angle: 27.35 deg;
+}

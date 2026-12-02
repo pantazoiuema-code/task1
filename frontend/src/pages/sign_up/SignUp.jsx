@@ -5,6 +5,7 @@ import nameImage from "../../assets/person.png"
 import phoneImage from "../../assets/phone.png"
 import mailImage from "../../assets/mail.png"
 import lockImage from "../../assets/lock.png"
+import logoImage from "../../assets/logo.png"
 
 export default function SignUpPage(){
 
@@ -15,6 +16,7 @@ export default function SignUpPage(){
     const [confirmlock, setConfirmLock] = useState()
 
     return(<div className='signup-container'>
+        
         <div className='title-wrapper'>
             <p>Pregatit sa devii influencer IT?</p>
         </div>

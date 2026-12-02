@@ -1,12 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 .signup-container{
     height: 793px;
     width: 703px;
     background-color:#2B4ED6;
     border-radius: 25px;
-    top: 143px;
+    top: 170px;
     left: 609px;
 }
+
 .title-wrapper{
     color: white;
     font-family: Montserrat;
@@ -33,6 +35,7 @@
     align-items: center;
     height: 30%;
 }
+
 button{
     width: 344px;
     height: 74px;
