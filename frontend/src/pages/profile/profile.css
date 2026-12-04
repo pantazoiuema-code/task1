@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.profile-container{
+    background: #2B4ED6;
+    width: 80%;
+    border-radius: 25px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.date-wrapper{
+    width: 100%;
+    height:200px;
+    border-bottom: 1px solid white;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.profilepic-wrapper{
+    margin-left: 40px;
+    width: 150px;
+    height: 150px;
+}
+
+.profilepic-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.scris-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.name-wrapper{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    margin-top: 50px;
+}
+
+.subs-wrapper{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    display: flex;
+    align-items: center;  
+    flex-direction: row;              
+}
+
+.button-wrapper{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    margin-bottom: 50px;
+}
+
+.button-wrapper button{
+    margin: 0;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    background-color: #4D4D4D;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.sublinie-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.butoane-wrapper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 420px;
+}
+.create-wrapper,
+.vlog-wrapper,
+.filters-wrapper,
+.create-wrapper button,
+.filters-wrapper button,
+.vlog-wrapper div {
+    margin-top: 0 ;
+    margin-bottom: 0 ;
+}
+
+.vlog-wrapper{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+}
+
+.create-wrapper{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+

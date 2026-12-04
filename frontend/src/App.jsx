@@ -5,6 +5,8 @@ import HomeNelogPage from './pages/homepage_nelogat/HomeNelog.jsx'
 import HomeLogPage from './pages/homepage_logat/HomeLog.jsx'
 import LogInPage from './pages/log_in/login.jsx'
 import ForgotPassPage from './pages/log_in/forgot/forgot.jsx'
+import ProfilePage from './pages/profile/profile.jsx'
+import AddPage from './pages/add/add_video.jsx'
 
 function App() {
 
@@ -13,8 +15,10 @@ function App() {
     {/*<SignUpPage />
     <HomeNelogPage/>
     <HomeLogPage/>
-    <LogInPage/>*/}
+    <LogInPage/>
     <ForgotPassPage/>
+    <ProfilePage/>*/}
+    <AddPage/>
   </div>
  )
 }
