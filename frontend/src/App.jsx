@@ -17,8 +17,9 @@ function App() {
     <HomeLogPage/>
     <LogInPage/>
     <ForgotPassPage/>
-    <ProfilePage/>*/}
-    <AddPage/>
+    <ProfilePage/>
+    <AddPage/>*/}
+    <ProfilePage/>
   </div>
  )
 }
