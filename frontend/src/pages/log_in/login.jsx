@@ -24,6 +24,7 @@ export default function LoginPage(){
         <div className="botton-wrapper">
              <button onClick={()=>{
                 console.log(checkmail, '>>>', checkpass)
+                if (onLogin) onLogin();
             }}>
                 LOG IN
             </button>

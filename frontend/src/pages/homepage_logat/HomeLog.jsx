@@ -7,7 +7,6 @@ import Icons from "../../assets/icons.png"
 export default function Mesaj(){
     return(
     <div className="log-page"> 
-        {/*<Background extended={true} />*/}
         <div className="start-wrapper">
             <img src={LogoIT} />
             <h1 className="vlog-wrapper">VLOGS</h1>
