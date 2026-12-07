@@ -101,4 +101,27 @@ router.delete('/:id', protect, async (req, res) => {
   }
 });
 
+router.post('/:id/comment', protect, async (req, res) => {
+  try {
+    const { text } = req.body;
+    if (!text || !text.trim()) {
+      return res.status(400).json({ message: 'Comentariul nu poate fi gol.' });
+    }
+
+    const user = await User.findById(req.userId);
+    const video = await Video.findById(req.params.id);
+    if (!video) return res.status(404).json({ message: 'Videoclip negăsit.' });
+
+    video.comments.push({
+      authorName: user ? user.fullName : 'Influencer IT',
+      text: text.trim()
+    });
+
+    await video.save();
+    res.status(201).json(video);
+  } catch (error) {
+    res.status(500).json({ message: 'Eroare la adăugarea comentariului.' });
+  }
+});
+
 export default router;
