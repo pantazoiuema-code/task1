@@ -57,4 +57,4 @@ Căutare, Filtrare și Sortare (SearchPage): Căutare după titlu ($regex), filt
 Vizualizări & Comentarii: Incrementarea automată a vizualizărilor (PATCH /api/videos/:id/view) și posibilitatea utilizatorilor logați de a lăsa comentarii la videoclipuri (POST /api/videos/:id/comment).
 
 ## Opinia mea
-Pentru mine proba a fost foarte interesantă, dar și un pic dificilă. Mi-a oferit ocazia să învăț ce înseamnă să creezi un site funcțional de la zero și câte lucruri se pot strica prin adăugarea unei singure linii noi de cod. Am întâmpinat dificultăți la aranjarea elementelor pe pagină, încadrarea și vizibilitatea lor. Cu toate acestea, am lucrat cu plăcere la proiect și mi-am dat seama cât de mult îmi place dezvoltarea web.
+Pentru mine proba a fost foarte interesanta, dar si un pic dificila. Mi-a oferit ocazia sa invat ce inseamna sa creezi un site functional de la zero si cate lucruri se pot strica prin adaugarea unei singure linii noi. Am intampinat dificultati la aranjarea elementelor pe pagina, incadrarea, vizibilitatea lor. Cu toate acestea am lucrat cu placere la proiect si mi-am dat seama cat de mult imi place dezvoltarea web.
