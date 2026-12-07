@@ -1,44 +1,50 @@
-.ups-container{
+.ups-container {
+    position: relative;
+    z-index: 10;
     width: 703px;
     height: 534px;
     border-radius: 25px;
     background: #2B4ED6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 140px auto 0;
+    padding: 40px;
+    box-sizing: border-box;
 }
 
-.title-wrapper{
-    font-family: Montserrat;
+.ups-container .title-wrapper {
+    font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: 40px;
-    line-height: 100%;
-    letter-spacing: 0%;
+    line-height: 1.1;
     text-align: center;
-    vertical-align: middle;
     color: white;
-    margin-top: 60px;
-    margin-bottom: 90px;
+    margin-bottom: 60px;
 }
 
-.button-wrapper{
+.ups-container .title-wrapper p {
+    margin: 0;
+}
+
+.ups-container .button-wrapper {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 30%;
-    margin-top: 40px;
+    margin-top: 60px;
 }
 
-button{
+.ups-container button {
     width: 344px;
     height: 74px;
     background-color: #322E33;
     color: white;
-    font-family: Montserrat;
+    font-family: 'Montserrat', sans-serif;
     font-weight: 700;
-    font-style: Bold;
     font-size: 36px;
-    line-height: 100%;
-    letter-spacing: 0%;
     text-align: center;
-    vertical-align: middle;
+    border: none;
     border-radius: 15px;
     cursor: pointer;
 }

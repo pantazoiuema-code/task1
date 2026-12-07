@@ -18,12 +18,16 @@ const[mail,setMail] = useState()
             </div>
 
             <div className="button-wrapper">
-            <button onClick={()=>{
-                console.log(remembername, ">>>>>", rememberphone, ">>>>>", remembermail, ">>>>>", confirmlock, ">>>>>", confirmlock)
-            }}>
-                SEND
-            </button>
-        </div>
+                <button onClick={() => {
+                    if (!mail) {
+                        alert("Introdu adresa de e-mail!");
+                        return;
+                    }
+                    alert(`Un link de resetare a parolei a fost trimis la ${mail}!`);
+                }}>
+                    SEND
+                </button>
+            </div>  
         </div>
     )
 }

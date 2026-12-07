@@ -2,7 +2,6 @@ import { useState } from 'react'
 import "./HomeLog.css"
 import LogoIT from "../../assets/logo.svg"
 import Icons from "../../assets/icons.png"
-/*import Background from '../background/background.jsx'*/
 
 export default function Mesaj(){
     return(
